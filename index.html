@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aula JS</title>
+ <link rel ="stylesheet" href ="style.css">
+</head>
+<body>
+
+  <h1>Cadastro de Postagem</h1>
+
+  <h2>Daniel </h2>
+  <!-- FORMULÁRIO — POST -->
+  <form id="post-form">
+
+    <label for="input-title">Título</label>
+    <input type="text" id="input-title" placeholder="Digite o título..." required />
+
+    <label for="input-body">Conteúdo</label>
+    <textarea id="input-body" placeholder="Digite o conteúdo..." required></textarea>
+
+    <button type="submit">Enviar POST</button>
+
+  </form>
+
+<!-- A tag <pre> no HTML define um bloco de texto pré-formatado, exibindo-o exatamente como escrito no código-fonte. Ela preserva espaços em branco, quebras de linha e tabulações, renderizando o conteúdo com uma fonte monoespaçada (tipo máquina de escrever). -->
+  <!-- RESPOSTA DO POST -->
+  <pre id="response-post"></pre>
+
+  <hr />
+
+  <!-- BOTÃO GET -->
+  <button id="btn-get">Buscar Posts (GET)</button>
+  <button onclick="paginaAnterior()">Anterior</button>
+  <button onclick="proximaPagina()">Próxima</button>
+
+  <!-- LISTA DE POSTS -->
+  <ul id="post-list"></ul>
+
+ <script src="script.js"></script>
+
+</body>
+</html>
